@@ -1,0 +1,286 @@
+import { StreetFood } from '@/types';
+
+export const streetFoods: StreetFood[] = [
+  // Asian Street Foods
+  {
+    id: 'pad-thai',
+    name: 'Pad Thai',
+    region: 'Asia',
+    country: 'Thailand',
+    description: 'Stir-fried rice noodles with eggs, tofu, tamarind pulp, fish sauce, dried shrimp, garlic, red chili pepper, and palm sugar, served with lime wedges and peanuts.',
+    ingredients: ['Rice noodles', 'Eggs', 'Tofu', 'Tamarind', 'Fish sauce', 'Peanuts', 'Bean sprouts', 'Lime'],
+    price: 8.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-orange-400 via-red-400 to-pink-500'
+  },
+  {
+    id: 'takoyaki',
+    name: 'Takoyaki',
+    region: 'Asia',
+    country: 'Japan',
+    description: 'Ball-shaped Japanese snack made of wheat flour-based batter filled with minced octopus, tempura scraps, pickled ginger, and green onion, topped with takoyaki sauce and bonito flakes.',
+    ingredients: ['Octopus', 'Wheat flour', 'Eggs', 'Dashi', 'Green onion', 'Pickled ginger', 'Bonito flakes'],
+    price: 7.50,
+    spicyLevel: 0,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-amber-300 via-orange-400 to-red-400'
+  },
+  {
+    id: 'banh-mi',
+    name: 'Bánh Mì',
+    region: 'Asia',
+    country: 'Vietnam',
+    description: 'Vietnamese sandwich with French baguette filled with various meats, pickled vegetables, cilantro, and chili peppers, creating a perfect fusion of flavors.',
+    ingredients: ['Baguette', 'Pork', 'Pâté', 'Pickled carrots', 'Daikon', 'Cilantro', 'Jalapeños', 'Mayonnaise'],
+    price: 6.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-yellow-300 via-green-400 to-emerald-500'
+  },
+  {
+    id: 'samosa',
+    name: 'Samosa',
+    region: 'Asia',
+    country: 'India',
+    description: 'Fried or baked pastry with savory filling of spiced potatoes, onions, peas, and lentils. A popular snack across South Asia and beyond.',
+    ingredients: ['Flour', 'Potatoes', 'Peas', 'Cumin', 'Coriander', 'Garam masala', 'Chili', 'Oil'],
+    price: 4.99,
+    spicyLevel: 3,
+    popular: true,
+    vegetarian: true,
+    imageGradient: 'from-yellow-500 via-orange-500 to-red-600'
+  },
+  {
+    id: 'satay',
+    name: 'Satay',
+    region: 'Asia',
+    country: 'Indonesia',
+    description: 'Grilled skewered meat served with peanut sauce. Popular across Southeast Asia, featuring marinated chicken, beef, or lamb with aromatic spices.',
+    ingredients: ['Chicken', 'Lemongrass', 'Turmeric', 'Garlic', 'Peanuts', 'Coconut milk', 'Soy sauce'],
+    price: 9.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-amber-600 via-orange-600 to-red-700'
+  },
+
+  // European Street Foods
+  {
+    id: 'crepe',
+    name: 'Crêpe',
+    region: 'Europe',
+    country: 'France',
+    description: 'Thin pancake that can be filled with sweet or savory ingredients. Street vendors offer varieties from simple sugar and lemon to Nutella and banana.',
+    ingredients: ['Flour', 'Eggs', 'Milk', 'Butter', 'Sugar', 'Various fillings'],
+    price: 6.50,
+    spicyLevel: 0,
+    popular: true,
+    vegetarian: true,
+    imageGradient: 'from-yellow-200 via-amber-300 to-orange-400'
+  },
+  {
+    id: 'currywurst',
+    name: 'Currywurst',
+    region: 'Europe',
+    country: 'Germany',
+    description: 'Steamed then fried pork sausage cut into slices and seasoned with curry ketchup, a sauce based on spiced ketchup or tomato paste topped with curry powder.',
+    ingredients: ['Pork sausage', 'Ketchup', 'Curry powder', 'Paprika', 'Onions'],
+    price: 7.99,
+    spicyLevel: 1,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-red-500 via-orange-600 to-yellow-600'
+  },
+  {
+    id: 'churros',
+    name: 'Churros',
+    region: 'Europe',
+    country: 'Spain',
+    description: 'Fried dough pastry dusted with sugar and cinnamon, often served with thick hot chocolate for dipping. A beloved Spanish treat.',
+    ingredients: ['Flour', 'Water', 'Salt', 'Oil', 'Sugar', 'Cinnamon'],
+    price: 5.99,
+    spicyLevel: 0,
+    popular: true,
+    vegetarian: true,
+    imageGradient: 'from-amber-400 via-yellow-500 to-orange-500'
+  },
+  {
+    id: 'fish-chips',
+    name: 'Fish and Chips',
+    region: 'Europe',
+    country: 'United Kingdom',
+    description: 'Battered and fried fish served with thick-cut fried potatoes. A British classic often enjoyed with malt vinegar and mushy peas.',
+    ingredients: ['Cod', 'Flour', 'Beer batter', 'Potatoes', 'Oil', 'Salt', 'Vinegar'],
+    price: 11.99,
+    spicyLevel: 0,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-yellow-300 via-amber-400 to-orange-500'
+  },
+
+  // Latin American Street Foods
+  {
+    id: 'tacos',
+    name: 'Tacos al Pastor',
+    region: 'Latin America',
+    country: 'Mexico',
+    description: 'Marinated pork cooked on a vertical spit, served on corn tortillas with pineapple, onions, and cilantro. A Mexico City specialty.',
+    ingredients: ['Pork', 'Pineapple', 'Corn tortillas', 'Onions', 'Cilantro', 'Achiote', 'Chili'],
+    price: 9.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-red-500 via-orange-500 to-yellow-400'
+  },
+  {
+    id: 'empanadas',
+    name: 'Empanadas',
+    region: 'Latin America',
+    country: 'Argentina',
+    description: 'Baked or fried pastry stuffed with various fillings including beef, chicken, cheese, or vegetables. Popular throughout Latin America.',
+    ingredients: ['Flour', 'Beef', 'Onions', 'Eggs', 'Olives', 'Raisins', 'Cumin', 'Paprika'],
+    price: 6.99,
+    spicyLevel: 1,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-yellow-400 via-orange-500 to-red-500'
+  },
+  {
+    id: 'arepas',
+    name: 'Arepas',
+    region: 'Latin America',
+    country: 'Venezuela',
+    description: 'Cornmeal cakes that can be grilled, baked, or fried, then split and filled with various ingredients like cheese, meat, or beans.',
+    ingredients: ['Cornmeal', 'Water', 'Salt', 'Cheese', 'Beans', 'Meat', 'Avocado'],
+    price: 7.50,
+    spicyLevel: 1,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-yellow-300 via-amber-400 to-orange-500'
+  },
+  {
+    id: 'ceviche',
+    name: 'Ceviche',
+    region: 'Latin America',
+    country: 'Peru',
+    description: 'Fresh raw fish cured in citrus juices and spiced with chili peppers, served with onions, cilantro, and sweet potato.',
+    ingredients: ['White fish', 'Lime juice', 'Red onion', 'Cilantro', 'Chili peppers', 'Sweet potato', 'Corn'],
+    price: 12.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-lime-300 via-green-400 to-teal-500'
+  },
+
+  // Middle Eastern Street Foods
+  {
+    id: 'falafel',
+    name: 'Falafel',
+    region: 'Middle East',
+    country: 'Lebanon',
+    description: 'Deep-fried balls made from ground chickpeas or fava beans, served in pita bread with vegetables and tahini sauce.',
+    ingredients: ['Chickpeas', 'Onions', 'Garlic', 'Parsley', 'Cumin', 'Coriander', 'Tahini'],
+    price: 7.99,
+    spicyLevel: 1,
+    popular: true,
+    vegetarian: true,
+    imageGradient: 'from-green-400 via-emerald-500 to-teal-600'
+  },
+  {
+    id: 'shawarma',
+    name: 'Shawarma',
+    region: 'Middle East',
+    country: 'Lebanon',
+    description: 'Meat prepared on a rotating spit, shaved off and wrapped in flatbread with vegetables, tahini, and garlic sauce.',
+    ingredients: ['Chicken', 'Pita bread', 'Garlic sauce', 'Tahini', 'Tomatoes', 'Pickles', 'Onions'],
+    price: 9.99,
+    spicyLevel: 1,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-amber-400 via-orange-500 to-red-500'
+  },
+  {
+    id: 'kebab',
+    name: 'Döner Kebab',
+    region: 'Middle East',
+    country: 'Turkey',
+    description: 'Seasoned meat cooked on a vertical rotisserie, served in flatbread with salad and sauces. A Turkish street food staple.',
+    ingredients: ['Lamb', 'Flatbread', 'Lettuce', 'Tomatoes', 'Onions', 'Yogurt sauce', 'Chili sauce'],
+    price: 10.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-red-600 via-orange-600 to-amber-600'
+  },
+  {
+    id: 'manakish',
+    name: 'Manakish',
+    region: 'Middle East',
+    country: 'Lebanon',
+    description: 'Flatbread topped with zaatar, cheese, or ground meat. Often called "Lebanese pizza" and enjoyed for breakfast.',
+    ingredients: ['Flour', 'Zaatar', 'Olive oil', 'Cheese', 'Sesame seeds', 'Thyme', 'Sumac'],
+    price: 6.50,
+    spicyLevel: 0,
+    popular: true,
+    vegetarian: true,
+    imageGradient: 'from-green-500 via-lime-500 to-yellow-500'
+  },
+
+  // African Street Foods
+  {
+    id: 'bunny-chow',
+    name: 'Bunny Chow',
+    region: 'Africa',
+    country: 'South Africa',
+    description: 'Hollowed-out loaf of bread filled with curry. Originated in Durban\'s Indian community and became a South African favorite.',
+    ingredients: ['Bread loaf', 'Curry', 'Potatoes', 'Beans', 'Meat', 'Spices', 'Tomatoes'],
+    price: 8.99,
+    spicyLevel: 3,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-orange-500 via-red-500 to-pink-600'
+  },
+  {
+    id: 'suya',
+    name: 'Suya',
+    region: 'Africa',
+    country: 'Nigeria',
+    description: 'Spicy skewered meat grilled over an open flame, coated with ground peanuts and spices. A popular West African street food.',
+    ingredients: ['Beef', 'Peanuts', 'Cayenne pepper', 'Ginger', 'Garlic', 'Onions', 'Paprika'],
+    price: 9.50,
+    spicyLevel: 4,
+    popular: true,
+    vegetarian: false,
+    imageGradient: 'from-red-600 via-orange-600 to-amber-700'
+  },
+  {
+    id: 'koshari',
+    name: 'Koshari',
+    region: 'Africa',
+    country: 'Egypt',
+    description: 'Egyptian national dish combining rice, lentils, pasta, and chickpeas topped with spicy tomato sauce and crispy fried onions.',
+    ingredients: ['Rice', 'Lentils', 'Pasta', 'Chickpeas', 'Tomato sauce', 'Fried onions', 'Garlic', 'Vinegar'],
+    price: 7.99,
+    spicyLevel: 2,
+    popular: true,
+    vegetarian: true,
+    imageGradient: 'from-amber-500 via-orange-600 to-red-600'
+  },
+  {
+    id: 'brik',
+    name: 'Brik',
+    region: 'Africa',
+    country: 'Tunisia',
+    description: 'Thin pastry filled with egg, tuna, harissa, and parsley, then deep-fried until crispy. A Tunisian delicacy.',
+    ingredients: ['Phyllo pastry', 'Eggs', 'Tuna', 'Harissa', 'Parsley', 'Capers', 'Onions'],
+    price: 6.99,
+    spicyLevel: 3,
+    popular: false,
+    vegetarian: false,
+    imageGradient: 'from-yellow-400 via-orange-500 to-red-600'
+  }
+];
